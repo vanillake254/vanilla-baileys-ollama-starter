@@ -1,0 +1,16 @@
+{
+  "name": "vanilla-baileys-ollama-starter",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot Template utilizing Baileys and local Ollama models",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Vanilla Softwares",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^9.6.0"
+  }
+}
